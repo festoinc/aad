@@ -1,3 +1,0 @@
-{
-  "commandTemplate": "gemini --prompt ' @PROMPT.md iteration{{iterationId}} ' --output-format text --model gemini-3-flash-preview"
-}
